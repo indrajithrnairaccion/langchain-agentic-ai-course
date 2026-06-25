@@ -1,0 +1,12 @@
+ git push
+fatal: The current branch search-agent has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin search-agent
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+(langchain-course) indrajithr@indrajithr-mac langchain-course % git branch
+  main
+* search-agent
